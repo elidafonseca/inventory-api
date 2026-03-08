@@ -1,0 +1,24 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+
+    "TABLE_CONN": "UseDevelopmentStorage=true",
+    "BLOB_CONN": "UseDevelopmentStorage=true",
+
+    "TABLE_USERS": "Users",
+    "TABLE_PRODUCTS": "Products",
+    "TABLE_PRODUCT_UNITS": "ProductUnits",
+    "TABLE_MOVEMENTS": "Movements",
+
+    "PHOTO_CONTAINER": "product-photos",
+    "REPORT_CONTAINER": "reports",
+
+    "AUTH_SECRET": "LOCAL_CHANGE_ME_SUPER_SECRET",
+    "SEED_SECRET": "LOCAL_SEED_SECRET",
+    "JWT_ISSUER": "inventory-api",
+    "JWT_AUDIENCE": "inventory-app",
+    "JWT_EXP_MINUTES": "720"
+  }
+}
